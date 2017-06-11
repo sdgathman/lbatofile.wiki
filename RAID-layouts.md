@@ -17,3 +17,17 @@ RAID 6 uses 2 chunks to keep parity data of the data chunks. One chunk is calcul
 | P[78]    | Q[78P]  | 7      | 8      |
 
 Where `P[xy]` is the XOR parity over block `x` and `y` while `Q[xyz]` is Reed-Solomon parity over block `x`, `y` and `z`
+
+Conversely, for 6-disk array:
+
+| Disk 0  | Disk 1  | Disk 2  | Disk 3  | Disk 4  | Disk 5  |
+|---------|---------|---------|---------|---------|---------|
+| Q       | 1       | 2       | 3       | 4       | P       |
+| 5       | 6       | 7       | 8       | P       | Q       |
+| 10      | 11      | 12      | P       | Q       | 9       |
+| 15      | 16      | P       | Q       | 13      | 14      |
+| 20      | P       | Q       | 17      | 18      | 19      |
+| P       | Q       | 21      | 22      | 23      | 24      |
+| Q       | 25      | 26      | 27      | 28      | P       |
+| 29      | 30      | 31      | 32      | P       | Q       |
+| 34      | 35      | 36      | P       | Q       | 33      |
